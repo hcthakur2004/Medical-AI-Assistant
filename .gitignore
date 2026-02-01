@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific - Data & Secrets
+credentials/
+uploads/
+reports/
+data/
+chroma_db/
+temp/
+
+# Logs
+*.log
+logs/
+
+# MacOS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
