@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data & Secrets (will be recreated)
+.env
+credentials/
+data/
+uploads/
+reports/
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Documentation (keep README_HF.md)
+README.md
+CONTRIBUTING.md
+LICENSE
+
+# Docker
+.dockerignore
+docker-compose.yml
+
+# MacOS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
